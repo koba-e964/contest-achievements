@@ -1,8 +1,8 @@
-Solved: 1637, All: 3678
+Solved: 1637, All: 3679
 
 | |unsolved|whole|ratio|progress|
 |----|----|----|----|----|
-|**All**| 2041 | 3678 | 55.492%| ![45%](https://progress-bar.xyz/45?title=All) |
+|**All**| 2042 | 3679 | 55.504%| ![44%](https://progress-bar.xyz/44?title=All) |
 |**Level 1**| 166 | 333 | 49.850%| ![50%](https://progress-bar.xyz/50?title=All) |
 |**Level 1.5**| 226 | 377 | 59.947%| ![40%](https://progress-bar.xyz/40?title=All) |
 |**Level 2**| 332 | 535 | 62.056%| ![38%](https://progress-bar.xyz/38?title=All) |
@@ -12,6 +12,6 @@ Solved: 1637, All: 3678
 |**Level 4**| 171 | 354 | 48.305%| ![52%](https://progress-bar.xyz/52?title=All) |
 |**Level 4.5**| 105 | 124 | 84.677%| ![15%](https://progress-bar.xyz/15?title=All) |
 |**Level 5**| 70 | 91 | 76.923%| ![23%](https://progress-bar.xyz/23?title=All) |
-|**Level 5.5**| 9 | 9 | 100.000%| ![0%](https://progress-bar.xyz/0?title=All) |
+|**Level 5.5**| 10 | 10 | 100.000%| ![0%](https://progress-bar.xyz/0?title=All) |
 |**Level 6**| 5 | 6 | 83.333%| ![17%](https://progress-bar.xyz/17?title=All) |
-|**Star**|5543.5 | 9958.5 |55.666%| ![44%](https://progress-bar.xyz/44?title=All) |
+|**Star**|5549.0 | 9964.0 |55.690%| ![44%](https://progress-bar.xyz/44?title=All) |
